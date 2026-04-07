@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o Israel Smoly
 
-<!--
-**ESMOLEV/ESMOLEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aluno Desenvolvedor
 
-Here are some ideas to get you started:
+Estou iniciando minha jornada no mundo da programação e utilizando este espaço para documentar minha evolução e meus projetos.
+Engenheiro eletrcista, especialista em meio ambiente e especialista em estratégias para a competividade empresarial. 
+### 🚀 Sobre mim
+Atualmente estudando: **HTML, CSS e as bases do Git/GitHub.**
+Objetivo para 2026: Dominar o fluxo de trabalho de um desenvolvedor e criar meus primeiros projetos reais.
+- ⚡ Curiosidade: gosto de musica, toco apenas contra baixo em aprendizado eterno... 
+- ⚡ Hobby: fazer IHMs com arduinos usando a linguagem c como base
+### 🛠️ Tecnologias que estou explorando:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+###  Vamos nos conectar?
